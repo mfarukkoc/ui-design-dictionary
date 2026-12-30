@@ -24,7 +24,7 @@ When the request is to make a UI feel less generic, less "AI-generated", or more
 
 ## Use it well
 
-- Read **When to use it** and **Trade-offs** before applying an entry. UI guidance depends on audience, content, platform, brand, and context; treat entries as conditions and trade-offs, not laws.
+- Read **When to use it** and **Trade-offs and pitfalls** before applying an entry. UI guidance depends on audience, content, platform, brand, and context; treat entries as conditions and trade-offs, not laws.
 - Accessibility is part of every UI decision—not a late checklist. Check color contrast, keyboard and focus behavior, touch targets, motion preferences, semantics, and content when choosing a pattern.
 - For web and mobile development, account for platform conventions, browser history, safe areas, keyboards, permissions, performance, and offline behavior. Do not assume one platform's habits translate directly.
 - Prefer specific content, hierarchy, and a coherent point of view over trend collection. Avoid both default template/AI-slop patterns and "unslop" that is merely quirky, noisy, or unreadable.
