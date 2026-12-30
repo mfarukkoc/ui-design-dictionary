@@ -1,9 +1,9 @@
 ---
 name: ui-design-dictionary
-description: Offline, decision-oriented lookup for UI and UX design across web and mobile apps. Use when choosing typography, color, layout, components, motion, forms, navigation, accessibility, or research methods; when reviewing an interface; or when making a UI less generic, less template-like, or less AI-slop—see UNSLOP.md for the anti-generic design method.
+description: Decision-oriented lookup for UI and UX design across web and mobile apps. Use when choosing typography, color, layout, components, motion, forms, navigation, accessibility, or research methods; when reviewing an interface; or when making a UI less generic, less template-like, or less AI-slop—see UNSLOP.md for the anti-generic design method.
 ---
 
-# UI Design Dictionary (offline)
+# UI Design Dictionary
 
 A local, tool-neutral reference for designing and reviewing user-facing interfaces and apps on the web and mobile. No network access is needed. This version covers **164 entries across 18 categories**, including Unslop & Design Intent, visual craft, interaction, forms, navigation, accessibility, content, data display, design systems, UX flows, platform UX, research, and UI engineering.
 
@@ -26,6 +26,6 @@ When the request is to make a UI feel less generic, less "AI-generated", or more
 
 - Read **When to use it** and **Trade-offs and pitfalls** before applying an entry. UI guidance depends on audience, content, platform, brand, and context; treat entries as conditions and trade-offs, not laws.
 - Accessibility is part of every UI decision—not a late checklist. Check color contrast, keyboard and focus behavior, touch targets, motion preferences, semantics, and content when choosing a pattern.
-- For web and mobile development, account for platform conventions, browser history, safe areas, keyboards, permissions, performance, and offline behavior. Do not assume one platform's habits translate directly.
+- For web and mobile development, account for platform conventions, browser history, safe areas, keyboards, permissions, performance, and network-loss behavior. Do not assume one platform's habits translate directly.
 - Prefer specific content, hierarchy, and a coherent point of view over trend collection. Avoid both default template/AI-slop patterns and "unslop" that is merely quirky, noisy, or unreadable.
 - Use the dictionary as reference material alongside the actual product, users, code, and measurements—not as a substitute for them. A missing term is a gap in this dictionary, not evidence that no suitable pattern exists.

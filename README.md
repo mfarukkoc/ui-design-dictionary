@@ -1,6 +1,6 @@
 # UI Design Dictionary
 
-An offline, decision-oriented UI/UX reference and agent skill for designing and reviewing user-facing web and mobile apps. Instead of stopping at definitions, each entry explains when a pattern fits, how it works, its trade-offs, a concrete example, common misconceptions, and related alternatives.
+A decision-oriented UI/UX reference and agent skill for designing and reviewing user-facing web and mobile apps. Instead of stopping at definitions, each entry explains when a pattern fits, how it works, its trade-offs, a concrete example, common misconceptions, and related alternatives.
 
 **Current corpus:** 164 entries across 18 categories, with 704 aliases, 816 related links, and 17 task/symptom lookup maps.
 
@@ -121,7 +121,7 @@ Review this signup flow for UX flow gaps, form errors, missing states, accessibi
 Our interface feels like generic AI slop. Use the ui-design-dictionary skill to diagnose the specific causes and propose a focused visual direction, with an optional signature element only if it earns its place.
 ```
 
-You can provide screenshots, code, or copy alongside the request. The dictionary itself is offline; it supplies design judgment and reference material, not live data or a substitute for testing with users.
+You can provide screenshots, code, or copy alongside the request. The dictionary supplies design judgment and reference material, not live data or a substitute for testing with users.
 
 ### Browse the dictionary manually
 
@@ -137,7 +137,7 @@ The canonical structured content lives in [entries.json](entries.json). The Mark
 
 - Read **When to use it** and **Trade-offs and pitfalls** before applying an entry. UI guidance depends on audience, content, platform, brand, and context; treat entries as conditions and trade-offs, not laws.
 - Treat accessibility as part of every UI decision—contrast, keyboard and focus behavior, touch targets, motion preferences, semantics, and content—not as a late checklist.
-- For web and mobile products, account for platform conventions, browser history, safe areas, keyboards, permissions, performance, and offline behavior. Do not assume one platform's habits translate directly.
+- For web and mobile products, account for platform conventions, browser history, safe areas, keyboards, permissions, performance, and network-loss behavior. Do not assume one platform's habits translate directly.
 - Prefer specific content, hierarchy, and a coherent point of view over trend collection. Avoid both default template/AI-slop patterns and "unslop" that is merely quirky, noisy, or unreadable.
 - Treat numbers in examples as illustrative unless the entry cites a standard or measurement. A missing term is a gap in this dictionary, not evidence that no suitable pattern exists.
 
