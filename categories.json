@@ -1,0 +1,92 @@
+[
+  {
+    "id": "unslop-ui",
+    "label": "Unslop & Design Intent",
+    "description": "Designing interfaces with a clear point of view, specificity, and craft instead of default AI-slop patterns."
+  },
+  {
+    "id": "visual-foundations",
+    "label": "Visual Foundations",
+    "description": "Hierarchy, contrast, balance, spacing, and perception that make a layout readable and composed."
+  },
+  {
+    "id": "typography",
+    "label": "Typography",
+    "description": "Choosing, setting, scaling, and loading type so interfaces read clearly and feel deliberate."
+  },
+  {
+    "id": "color",
+    "label": "Color & Contrast",
+    "description": "Color systems, semantic roles, contrast, dark mode, and accessible palettes."
+  },
+  {
+    "id": "layout-responsive",
+    "label": "Layout & Responsive Design",
+    "description": "Grids, breakpoints, fluid measures, density, and layouts that adapt across screens."
+  },
+  {
+    "id": "interaction-feedback",
+    "label": "Interaction & Feedback",
+    "description": "Affordances, system feedback, loading, empty and error states, and progressive disclosure."
+  },
+  {
+    "id": "forms-input",
+    "label": "Forms & Input",
+    "description": "Designing forms, controls, validation, autocomplete, and safe handling of destructive actions."
+  },
+  {
+    "id": "navigation-ia",
+    "label": "Navigation & Information Architecture",
+    "description": "Structuring findability, navigation, search, filters, and wayfinding."
+  },
+  {
+    "id": "components-patterns",
+    "label": "Components & Patterns",
+    "description": "Buttons, cards, dialogs, toasts, tooltips, drawers, and other recurring interface patterns."
+  },
+  {
+    "id": "motion-animation",
+    "label": "Motion & Animation",
+    "description": "Easing, duration, choreography, microinteractions, reduced motion, and animation performance."
+  },
+  {
+    "id": "accessibility-inclusion",
+    "label": "Accessibility & Inclusive Design",
+    "description": "WCAG, semantics, keyboard and focus, assistive technology, inclusion, and internationalization."
+  },
+  {
+    "id": "content-microcopy",
+    "label": "Content & Microcopy",
+    "description": "Labels, tone, concrete copy, plain language, and designing with real content."
+  },
+  {
+    "id": "data-display",
+    "label": "Data Display & Dashboards",
+    "description": "Charts, tables, dashboards, annotations, and honest visual encoding of data."
+  },
+  {
+    "id": "design-systems",
+    "label": "Design Systems",
+    "description": "Tokens, component libraries, documentation, theming, and governance for consistent products."
+  },
+  {
+    "id": "user-research",
+    "label": "User Research & Validation",
+    "description": "Interviews, usability testing, heuristics, experiments, and synthesis with users."
+  },
+  {
+    "id": "ui-engineering",
+    "label": "UI Engineering & Performance",
+    "description": "CSS architecture, rendering performance, design handoff, and visual regression testing."
+  },
+  {
+    "id": "ux-flows",
+    "label": "UX Flows & Product Experience",
+    "description": "Shaping end-to-end user tasks, journeys, onboarding, and interaction flows before and across screens."
+  },
+  {
+    "id": "app-platform",
+    "label": "Web & Mobile App Platform",
+    "description": "Browser and device conventions, capabilities, and app-specific UX across web and mobile."
+  }
+]

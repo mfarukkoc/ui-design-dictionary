@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UI Design Dictionary entry",
+  "description": "Editor-facing schema for one entry in entries.json. tools/validate.py enforces this contract plus editorial checks such as word counts, alias collisions, and link targets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "term",
+    "category",
+    "short",
+    "what",
+    "useWhen",
+    "how",
+    "tradeoffs",
+    "example",
+    "tags",
+    "related"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Stable kebab-case identifier; unique across the dictionary."
+    },
+    "term": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Canonical display name."
+    },
+    "aka": {
+      "type": "array",
+      "description": "Alternative names, expansions, common spellings, and close search terms that should find this entry.",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 80,
+        "pattern": "^[^\\r\\n]+$"
+      }
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "One primary category id from categories.json."
+    },
+    "short": {
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 220,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Self-contained one-sentence definition, roughly 15 to 30 words."
+    },
+    "what": {
+      "type": "string",
+      "minLength": 80,
+      "maxLength": 2500,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Definition, problem solved, and the nearest concept it is not."
+    },
+    "useWhen": {
+      "type": "string",
+      "minLength": 80,
+      "maxLength": 2500,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Situations that justify it, and when something simpler is better."
+    },
+    "how": {
+      "type": "string",
+      "minLength": 80,
+      "maxLength": 2500,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Mechanism, implementation choices, and constraints."
+    },
+    "tradeoffs": {
+      "type": "string",
+      "minLength": 80,
+      "maxLength": 2500,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Costs, risks, failure modes, and interactions."
+    },
+    "example": {
+      "type": "string",
+      "minLength": 80,
+      "maxLength": 2500,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Concrete system scenario showing the mechanism and its boundary."
+    },
+    "misconception": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 700,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Optional correction of a common misunderstanding."
+    },
+    "whereYouMeetIt": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "Optional standards, products, or settings where the concept is encountered."
+    },
+    "tags": {
+      "type": "array",
+      "description": "One to three cross-cutting facets from tags.json.",
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      }
+    },
+    "related": {
+      "type": "array",
+      "description": "Two to five existing entry slugs: alternatives, prerequisites, or terms that change the trade-off.",
+      "minItems": 2,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "references": {
+      "type": "array",
+      "description": "Optional sources for normative or contested claims.",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 300,
+            "pattern": "^[^\\r\\n]+$"
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500,
+            "pattern": "^https?://[^\\s]+$"
+          }
+        }
+      }
+    }
+  }
+}

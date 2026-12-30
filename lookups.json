@@ -1,0 +1,104 @@
+[
+  {
+    "situation": "The UI feels generic or AI-generated",
+    "question": "The screen works, but it could belong to any product and feels assembled from template or AI defaults.",
+    "start": ["ai-slop-aesthetic", "unslop-ui", "design-point-of-view", "signature-element", "creative-constraints"],
+    "note": "Name what feels generic—structure, type, color, copy, states, or lack of a point of view—before reaching for a louder trend. Then choose a stance tied to the product, put real content first, and consider one signature move only if it earns its place. Unslop does not mean weird or decorative; clarity and accessibility remain constraints."
+  },
+  {
+    "situation": "Setting a visual direction for a new product",
+    "question": "The team needs a coherent look and feel rather than a pile of references and trends.",
+    "start": ["art-direction", "design-point-of-view", "visual-metaphor", "typeface-classification", "color-palette"],
+    "note": "Start from audience, product truth, and the feeling the product should evoke. A point of view becomes useful when it shapes type, color, composition, motion, and copy together. Extract principles from references instead of copying their surface, and test the direction on real screens and states."
+  },
+  {
+    "situation": "Improving visual hierarchy",
+    "question": "Users cannot tell what to look at first, or every element competes for attention.",
+    "start": ["visual-hierarchy", "visual-contrast", "alignment", "proximity", "whitespace"],
+    "note": "Decide the one thing each view is for, then rank everything else. Use size, weight, contrast, position, and space together; making a heading bigger is only one lever. Check the hierarchy by squinting, blurring, and reading the screen in the order your eye actually travels."
+  },
+  {
+    "situation": "Choosing and setting type",
+    "question": "The text is legible, but it feels generic, cramped, or inconsistent across headings, body, and UI labels.",
+    "start": ["typeface-classification", "font-pairing", "type-scale", "line-height", "measure"],
+    "note": "Pick typefaces for a role and a reason, then set a small scale rather than many ad hoc sizes. Line length and leading matter as much as the font. Test real content, long labels, numbers, and small screens; a display face that looks striking in a headline may fail in dense interface text."
+  },
+  {
+    "situation": "Building a color system",
+    "question": "Colors work in one mockup, but states, themes, and dark mode keep producing inconsistent or low-contrast screens.",
+    "start": ["color-palette", "color-scale", "semantic-color", "color-contrast", "dark-mode"],
+    "note": "Start with a limited palette and build systematic steps for each hue. Name colors by roles—surface, text, border, accent, danger—not by hex values, so themes can change without redesigning components. Verify contrast in every state; gradients and accent colors should have an intentional job."
+  },
+  {
+    "situation": "Designing a form people can finish",
+    "question": "Users abandon, misread fields, or hit errors they do not understand how to fix.",
+    "start": ["form-layout", "form-labels", "input-types", "input-validation", "error-messages"],
+    "note": "Ask only for what the task needs, choose controls that fit the data, and keep labels visible. Validate at a time and in a tone that helps rather than punishes. Pair every error with the field it belongs to and a specific next step; test keyboard, autofill, mobile keyboards, and long input."
+  },
+  {
+    "situation": "Designing loading, empty, and error states",
+    "question": "The happy path looks polished, but the screen looks broken, blank, or mysterious in other states.",
+    "start": ["loading-states", "empty-states", "error-states", "interface-feedback", "progressive-disclosure"],
+    "note": "Treat states as part of the design, not fallbacks. Loading should match expected wait and uncertainty; an empty state explains what belongs here and how to begin; an error state says what happened and how to recover without losing work. Distinguish no data yet, no results, loading, offline, and failure."
+  },
+  {
+    "situation": "Making an interface accessible",
+    "question": "The interface needs to work for keyboard, screen-reader, low-vision, motion-sensitive, and touch users, not just a mouse-driven demo.",
+    "start": ["wcag", "semantic-html", "keyboard-accessibility", "focus-management", "screen-reader-accessibility"],
+    "note": "Start with native semantics and keyboard/focus behavior; ARIA is for gaps, not a shortcut. Automated scans find some issues but cannot prove usability. Test real tasks with keyboard, zoom, and screen readers, and include accessibility in component and flow acceptance."
+  },
+  {
+    "situation": "Choosing how to show data",
+    "question": "A chart or dashboard exists to answer a question, but it is decorative, hard to read, or misleading.",
+    "start": ["chart-selection", "data-ink-ratio", "chart-axes", "chart-labels", "color-in-charts"],
+    "note": "Start with the question and the comparison the user must make, then choose the chart. Prefer direct labels and honest axes; truncating a non-zero axis may be valid for carefully labeled line charts and misleading for bars. Use color to encode meaning and remain readable for color-vision differences."
+  },
+  {
+    "situation": "Designing for mobile",
+    "question": "The desktop layout shrinks onto a phone, but navigation, touch targets, and one-handed use feel wrong.",
+    "start": ["mobile-first", "mobile-navigation", "touch-targets", "bottom-sheet", "adaptive-design"],
+    "note": "Design around reach, touch, and context rather than a scaled-down desktop. Navigation should reflect the small screen and platform conventions; touch targets need adequate hit areas and spacing. Use bottom sheets for contextual actions, and test safe areas, keyboards, orientation, and one-handed use."
+  },
+  {
+    "situation": "Building or scaling a design system",
+    "question": "Teams need consistent components and tokens, but every team has a different button and no one knows which pattern is current.",
+    "start": ["design-system", "design-tokens", "component-library", "component-api", "design-system-governance"],
+    "note": "A design system is more than a component library: tokens carry decisions, components expose clear APIs and states, and governance covers contribution, versioning, and deprecation. Treat accessibility and content behavior as part of the component contract. Start with what teams reuse most instead of designing every possible component."
+  },
+  {
+    "situation": "Validating a design with users",
+    "question": "The team has opinions about the design and needs evidence about whether real people can use it.",
+    "start": ["usability-testing", "heuristic-evaluation", "user-interviews", "a-b-testing", "funnel-analysis"],
+    "note": "Match the method to the question. Interviews reveal goals and language; usability tests reveal task friction; heuristic evaluation is a fast expert check; A/B tests compare defined outcomes at scale; funnel analysis locates drop-off. Small qualitative studies explain why; they do not prove prevalence or business impact."
+  },
+  {
+    "situation": "Adding motion without hurting usability",
+    "question": "The interface feels either lifeless or over-animated, and motion may be distracting or uncomfortable.",
+    "start": ["easing-curves", "duration", "choreography", "reduced-motion", "microinteractions"],
+    "note": "Motion should explain cause, continuity, or status. Use easing and duration relative to distance and context, and keep small state feedback snappier than large spatial transitions. Respect reduced-motion preferences, avoid endless decorative loops, and verify performance on real devices."
+  },
+  {
+    "situation": "Making an interface feel faster",
+    "question": "The app is technically working, but initial load, interaction, or layout shifts make it feel slow and unstable.",
+    "start": ["core-web-vitals", "critical-rendering-path", "cumulative-layout-shift", "responsive-images", "lazy-loading"],
+    "note": "Perceived speed is part of UI quality. Measure real loading, interactivity, and visual stability rather than only server time. Reserve space for images and dynamic content, deliver appropriate image sizes, and defer offscreen work without making interactions feel late or hiding content from accessibility and search."
+  },
+  {
+    "situation": "Mapping a user flow before building screens",
+    "question": "The team is designing screens before agreeing on the steps, decisions, and failure paths users must go through.",
+    "start": ["user-flow", "task-analysis", "wireframe", "prototype", "happy-path"],
+    "note": "Start with the real task and its decisions, not the feature list. Map the happy path, then branches, errors, recovery, and return paths. Wireframes pin structure and content hierarchy before visual style; prototypes test flow and behavior before costly implementation."
+  },
+  {
+    "situation": "Shipping a web app or mobile app",
+    "question": "The interface needs to behave like a real app across browsers and devices, including network loss, permissions, and returning to a specific screen.",
+    "start": ["progressive-web-app", "offline-first", "push-notifications", "permission-prompts", "deep-linking"],
+    "note": "Treat platform behavior as design material. Offline and slow networks need explicit sync and stale states; push notifications need relevance and permission timing; deep links must restore the right screen and auth state. Follow browser history and platform conventions so back, refresh, and reopen behave as users expect."
+  },
+  {
+    "situation": "Localizing an interface for another language",
+    "question": "The interface must work in another language, script, or locale without breaking layout, meaning, or tone.",
+    "start": ["internationalization", "localization", "rtl-design", "inclusive-design", "inclusive-language"],
+    "note": "Internationalize structure and content first, then localize for the target locale rather than translating word for word. Allow for text expansion, different plural and date/number formats, and right-to-left layouts. Test with real translated content and avoid embedding meaning in images, icons, or wordplay alone."
+  }
+]
