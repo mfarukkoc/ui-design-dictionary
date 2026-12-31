@@ -7,6 +7,8 @@ description: Decision-oriented lookup for UI and UX design across web and mobile
 
 A local, tool-neutral reference for designing and reviewing user-facing interfaces and apps on the web and mobile. No network access is needed. This version covers **164 entries across 18 categories**, including Unslop & Design Intent, visual craft, interaction, forms, navigation, accessibility, content, data display, design systems, UX flows, platform UX, research, and UI engineering.
 
+The illustrated companion website is at [design.mfarukkoc.com](https://design.mfarukkoc.com/); it covers the same entries with an animated visual note, search, and reading paths.
+
 All paths below are relative to this skill's folder.
 
 ## Look up a term

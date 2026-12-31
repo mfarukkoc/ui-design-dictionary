@@ -4,6 +4,8 @@ A decision-oriented UI/UX reference and agent skill for designing and reviewing 
 
 **Current corpus:** 164 entries across 18 categories, with 704 aliases, 816 related links, and 17 task/symptom lookup maps.
 
+**Website:** [design.mfarukkoc.com](https://design.mfarukkoc.com/) — the illustrated companion to this repository, with an animated visual note for every entry, full-text search, categories, and reading paths.
+
 ## What's inside
 
 | Category | Entries |
@@ -124,6 +126,8 @@ Our interface feels like generic AI slop. Use the ui-design-dictionary skill to 
 You can provide screenshots, code, or copy alongside the request. The dictionary supplies design judgment and reference material, not live data or a substitute for testing with users.
 
 ### Browse the dictionary manually
+
+Prefer browsing visually? The illustrated companion site at [design.mfarukkoc.com](https://design.mfarukkoc.com/) covers all 164 entries with an animated visual note for each, plus search, categories, related entries, the Unslop playbook, and 17 reading paths.
 
 1. **Know the term?** Open [INDEX.md](INDEX.md), find the term by category, then read its section in the matching chapter under `terms/`.
 2. **Know an acronym, alternate name, or close search term?** Search [ALIASES.md](ALIASES.md), then open the canonical entry it names.
